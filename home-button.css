@@ -1,0 +1,33 @@
+/* SNUDI-FO 30 V3.18 — accueil : bouton personnalisable */
+.snudi-home-button-section { width:100%; min-width:0; }
+.snudi-home-button {
+  width:100%; min-height:58px; box-sizing:border-box;
+  display:flex; align-items:center; justify-content:center; gap:12px;
+  padding:15px 20px; border:0; border-radius:14px;
+  text-decoration:none; text-align:center; font:inherit; font-size:clamp(15px,2.1vw,18px);
+  font-weight:800; line-height:1.35; letter-spacing:0.005em;
+  cursor:pointer; box-shadow:0 3px 12px rgba(0,0,0,.1);
+  overflow-wrap:anywhere; -webkit-tap-highlight-color:transparent;
+}
+.snudi-home-button:hover {filter:brightness(.96); transform:translateY(-1px)}
+.snudi-home-button:active {transform:translateY(0)}
+.snudi-home-button:focus-visible {outline:3px solid #222; outline-offset:3px}
+.snudi-home-button-arrow {font-size:1.1em; flex:none}
+@media (max-width:480px) {.snudi-home-button {min-height:54px;padding:14px 12px;font-size:15px;border-radius:12px}}
+@media (prefers-reduced-motion:no-preference) {.snudi-home-button {transition:filter .15s,transform .15s}}
+
+/* Administration : la nouvelle section est indépendante de la gestion du bandeau */
+.snudi-home-button-admin {margin-top:24px;padding-top:24px;border-top:1px solid #ddd}
+.snudi-home-button-admin h2 {margin:0 0 7px}
+.snudi-home-button-admin p {margin:0 0 15px}
+.snudi-home-button-admin .cta-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.snudi-home-button-admin .cta-grid .wide {grid-column:1/-1}
+.snudi-home-button-admin .cta-colors {display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.snudi-home-button-admin input[type=color] {min-height:44px;width:70px;padding:4px;cursor:pointer}
+.snudi-home-button-admin .cta-preview {margin:16px 0;min-height:58px}
+.snudi-home-button-admin .cta-preview[hidden] {display:none}
+.snudi-home-button-admin .cta-check {display:flex;gap:10px;align-items:center;min-height:44px;font-weight:650}
+.snudi-home-button-admin .cta-check input {width:19px;height:19px;accent-color:#c60020}
+.snudi-home-button-admin .cta-feedback {margin-top:8px;font-size:.88rem}
+.snudi-home-button-admin .cta-feedback:empty {display:none}
+@media(max-width:600px){.snudi-home-button-admin .cta-grid {grid-template-columns:1fr}}
