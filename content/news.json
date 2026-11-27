@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-11-27",
+    "tag": "Actualité",
+    "title": "Livre noir de l'Inclusion !",
+    "summary": "Le SNUDI FO du Gard publie son Livre noir de l'inclusion scolaire.",
+    "url": "https://snudifo30.web.app/",
+    "id": "pub-mwysd2uu-6r6w0s",
+    "bodyHtml": "<p>Fruit d'un travail de longue haleine mené au sein de notre syndicat départemental, cet ouvrage prend appui sur la réalité vécue par les personnels dans les écoles du Gard.&nbsp;</p><p>Mais notre ambition va bien au-delà d'un constat départemental. À travers ce livre, nous avons voulu produire un véritable travail de fond, d'analyse historique, politique et institutionnelle de l'inclusion scolaire.&nbsp; C'est aussi cela, le travail de votre syndicat : partir des réalités du terrain, porter la parole des personnels, analyser les politiques publiques et construire des outils pour agir.&nbsp;&nbsp;</p><p>Nous espérons que ce travail, réalisé dans le Gard, fera date bien au-delà de notre département.&nbsp;&nbsp;</p><p>Éditer et imprimer un tel ouvrage représente un investissement financier important.&nbsp;C'est pourquoi nous invitons les collègues intéressés à soutenir cette initiative en commandant leur exemplaire au prix de 10 €.&nbsp;&nbsp;</p><p>Nous vous invitons également à découvrir la préface de notre ouvrage, en espérant que sa lecture vous donnera envie de soutenir, de partager et de promouvoir ce projet.&nbsp;&nbsp;</p><p>Ci-dessous vous pouvez lire la préface du livre et commander le livre noir de l'inclusion.</p>",
+    "cover": "./media/actualites/mwysd4je-ppej3k9shj-couverture.webp",
+    "attachments": [
+      {
+        "label": "le livre noir - préface",
+        "path": "media/pdfs/b6090030457df9710117de6bcb610c615725d477c0f7eb9be55180f895b1328a.pdf"
+      }
+    ]
+  },
+  {
     "date": "2026-11-19",
     "tag": "Actualité",
     "title": "Application : Affiche à partager",
