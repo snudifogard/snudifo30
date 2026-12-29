@@ -358,15 +358,15 @@
     "id": "d3",
     "section": "affichages",
     "title": "Calendrier des formations 2026-2027",
-    "summary": "Première partie des formations 2026/2027",
-    "bodyHtml": "<p>D'autres formations seront programmées en période 4.&nbsp;</p><p>Le planning sera confirmé prochainement.</p>",
+    "summary": "Formations 2026/2027",
+    "bodyHtml": "<p>N'hésitez pas à nous contacter pour vous inscrire :&nbsp;</p><p><br></p><p>snudi.fo.gard@gmail.com</p><p><br></p><p><br></p>",
     "tag": "",
-    "cover": "./media/outils/mwi1ozmo-5tosnyr18u-couverture.webp",
+    "cover": "./media/outils/my8l8b34-pa29qef1ur-couverture.webp",
     "order": 0,
     "attachments": [
       {
-        "label": "Planning Formations 26 27",
-        "path": "media/pdfs/6a15665c39db4ba743b7e705438558f7aee1b9c44a0d1e5af738a707cc8bbe57.pdf"
+        "label": "Planning Formations SNUDI30 -2",
+        "path": "media/pdfs/164fe6609c6990e5bf8046717bc91b79b1d59f9c8a96087f7027f9293f0d5aec.pdf"
       }
     ]
   },
