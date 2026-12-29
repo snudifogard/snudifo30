@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-29",
+    "tag": "Actualité",
+    "title": "Calendrier des Formations du SNUDI FO du Gard",
+    "summary": "Calendrier des Formations du SNUDI FO du Gard",
+    "attachments": [
+      {
+        "label": "Planning Formations SNUDI30 -2",
+        "path": "media/pdfs/164fe6609c6990e5bf8046717bc91b79b1d59f9c8a96087f7027f9293f0d5aec.pdf"
+      }
+    ],
+    "id": "pub-my8lexew-67gvcg",
+    "bodyHtml": "<h2>La formation est un droit !</h2><div><ul><li>Chaque personnel a droit à 12 jours de formation par an, sur temps scolaire et avec traitement !</li><li>La demande d'autorisation d'absence doit être déposée au moins 1 mois avant. (sauf pour l'AG, 72h suffisent)</li></ul><div>Inscrivez vous en nous envoyant un mail : <b><u>snudi.fo.gard@gmail.com</u></b></div></div>",
+    "cover": "./media/actualites/my8lezih-g6b96sejct-couverture.webp"
+  },
+  {
     "date": "2026-12-18",
     "tag": "Actualité",
     "title": "Circulaire temps partiel 2027/2028",
